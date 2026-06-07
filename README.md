@@ -26,8 +26,8 @@ sem necessidade de conta ou chave de API.
 
 ## 🖥️ Demonstração
 
-![Dados da missão](<img width="1653" height="483" alt="image" src="https://github.com/user-attachments/assets/72638cc7-4e87-4250-ad4b-9d185503e12b" />)
-![Alerta crítico](<img width="1513" height="310" alt="image" src="https://github.com/user-attachments/assets/52e9feb4-a10a-4064-9eb9-ff757057312e" />)
+![Dados da missão]()
+![Alerta crítico]()
 
 ---
 
