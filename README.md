@@ -26,8 +26,8 @@ sem necessidade de conta ou chave de API.
 
 ## 🖥️ Demonstração
 
-![Dados da missão](assets/dados_missao.png)
-![Alerta crítico](assets/alerta_critico.png)
+![Dados da missão](<img width="1653" height="483" alt="image" src="https://github.com/user-attachments/assets/72638cc7-4e87-4250-ad4b-9d185503e12b" />)
+![Alerta crítico](<img width="1513" height="310" alt="image" src="https://github.com/user-attachments/assets/52e9feb4-a10a-4064-9eb9-ff757057312e" />)
 
 ---
 
@@ -46,7 +46,7 @@ sem necessidade de conta ou chave de API.
 
 Abra o notebook no Google Colab:
 
-[Acessar Notebook](https://colab.research.google.com/drive/SEU_LINK_AQUI)
+[Acessar Notebook](https://colab.research.google.com/drive/1xdQcsWD4UOHiTd7I2UuCMysQ-_H1d9Yf?usp=sharing)
 
 Execute as células **em ordem**. O modelo Llama será instalado automaticamente na Célula 1.
 
@@ -69,7 +69,7 @@ Execute as células **em ordem**. O modelo Llama será instalado automaticamente
 
 ## 🎥 Vídeo de Demonstração
 
-[Assistir ao vídeo](https://link-do-video.com)
+[Assistir ao vídeo]([https://link-do-video.com](https://youtu.be/_fDWWq417z0))
 
 ---
 
